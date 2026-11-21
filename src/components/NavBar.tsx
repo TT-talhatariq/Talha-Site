@@ -35,7 +35,7 @@ const NavBar = ({ href = '#pricing', navLinks }: NavBarProps) => {
 
   const banner = isFriday
     ? '🕌 Blessed Friday Discount 🕌'
-    : '⏳ Limited Time Discount — Only a few hours left at this discount ⏳';
+    : '⏳ Limited Discount — Only a few hours left ⏳';
 
   return (
     <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-orange-400 shadow-sm">
