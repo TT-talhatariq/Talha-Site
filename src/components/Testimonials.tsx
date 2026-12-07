@@ -87,7 +87,7 @@ const Testimonials = ({
                   <span className="text-xl" aria-hidden>
                     ⭐
                   </span>
-                  <span>See 110+ reviews on Google Maps</span>
+                  <span>See 150+ reviews on Google Maps</span>
                   <span className="text-sm font-normal opacity-90" aria-hidden>
                     ↗
                   </span>
@@ -97,7 +97,7 @@ const Testimonials = ({
                   <span className="text-xl" aria-hidden>
                     ⭐
                   </span>
-                  <span>See all 110+ reviews</span>
+                  <span>See all 150+ reviews</span>
                 </Link>
               )}
             </div>
